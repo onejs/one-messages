@@ -1,0 +1,8 @@
+node_modules/
+/.one/
+/dist/
+/routes/routes.d.ts
+/generated/
+/.one-native-source.json
+/.one-native-source.swift.txt
+.DS_Store
